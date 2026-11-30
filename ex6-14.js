@@ -5,4 +5,4 @@ function henkou() {
 function modoru() {
     document.getElementById("syoukai").innerHTML =
     '<img src="image/IMG_4754.jpeg" width="300">';
-}
+} 
