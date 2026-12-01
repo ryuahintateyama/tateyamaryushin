@@ -1,7 +1,13 @@
-function changeImage() {
-    document.getElementById("photo").src = "image/IMG_4755.jpeg";
+function kirikae() {
 
-    setTimeout(function() {
-        document.getElementById("photo").src = "image/IMG_4754.jpeg";
-    }, 3000);
+    document.getElementById("gazou").src = "image/IMG_4755.jpeg";
+
+    setTimeout("modoru()", 3000);
+
+}
+
+function modoru() {
+
+    document.getElementById("gazou").src = "image/IMG_4754.jpeg";
+
 }
