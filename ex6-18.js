@@ -1,7 +1,7 @@
 function changeImage() {
-    document.getElementById("photo").src = "IMG_4755.jpeg";
+    document.getElementById("photo").src = "image/IMG_4755.jpeg";
 
     setTimeout(function() {
-        document.getElementById("photo").src = "IMG_4754.jpeg";
+        document.getElementById("photo").src = "image/IMG_4754.jpeg";
     }, 3000);
 }
